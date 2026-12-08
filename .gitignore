@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+.pytest_cache/
+*.pyc
+tracedeck.db
+tracedeck-local.json
+.DS_Store

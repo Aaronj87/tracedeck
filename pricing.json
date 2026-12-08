@@ -1,0 +1,1 @@
+{"rates":{"claude-haiku":{"input":0.8,"output":4.0},"claude-sonnet":{"input":3.0,"output":15.0},"gpt-4.1":{"input":2.0,"output":8.0},"gpt-4o":{"input":2.5,"output":10.0},"gpt-4o-mini":{"input":0.15,"output":0.6},"local-model":{"input":0.0,"output":0.0},"simulated-model":{"input":2.0,"output":8.0}}}

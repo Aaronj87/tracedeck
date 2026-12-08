@@ -1,0 +1,5 @@
+{"type": "session_start", "name": "session_start", "input": {"task": "Imported example trace"}}
+{"type": "step", "name": "plan", "output": {"plan": ["look up the record", "update it"]}, "tokens_in": 240, "tokens_out": 80, "model": "gpt-4o-mini", "duration_ms": 600}
+{"type": "tool_call", "name": "db_lookup", "input": {"table": "orders", "id": 1042}, "output": {"found": true}, "duration_ms": 140}
+{"type": "tool_call", "name": "db_update", "input": {"table": "orders", "id": 1042, "set": {"status": "shipped"}}, "output": {"updated": true}, "duration_ms": 180}
+{"type": "session_end", "name": "session_end", "output": {"outcome": "done"}}

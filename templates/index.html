@@ -1,0 +1,97 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TraceDeck — Flight Recorder for AI Agents</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand">
+    <div class="rec-dot" title="Recording"></div>
+    <div>
+      <div class="wordmark">AGENT<span>LENS</span></div>
+      <div class="tagline">FLIGHT RECORDER FOR AI AGENTS</div>
+    </div>
+  </div>
+  <div class="top-actions">
+    <span class="sim-legend">Striped badge = SIMULATED data</span>
+    <button id="seedBtn" class="btn">Load demo data</button>
+    <button id="themeBtn" class="btn">Light mode</button>
+  </div>
+</header>
+
+<section class="kpis" id="kpis"></section>
+
+<nav class="tabs">
+  <button class="tab active" data-view="sessions">Sessions</button>
+  <button class="tab" data-view="compare">Compare</button>
+  <button class="tab" data-view="heatmap">Failure Heatmap</button>
+  <button class="tab" data-view="live">Live Feed</button>
+</nav>
+
+<main>
+  <!-- SESSIONS -->
+  <section id="view-sessions" class="view active">
+    <div class="toolbar">
+      <input id="searchInput" type="search" placeholder="Search tasks, agents, session ids">
+      <select id="statusFilter">
+        <option value="">All statuses</option>
+        <option>completed</option><option>failed</option>
+        <option>stalled</option><option>running</option>
+      </select>
+      <select id="agentFilter"><option value="">All agents</option></select>
+      <select id="sortSelect">
+        <option value="newest">Newest first</option>
+        <option value="oldest">Oldest first</option>
+        <option value="agent">Agent A-Z</option>
+      </select>
+      <label class="btn file-btn">Import trace
+        <input id="importFile" type="file" accept=".json,.jsonl" hidden>
+      </label>
+    </div>
+    <div id="sessionList" class="session-list"></div>
+    <div id="detail" class="detail hidden"></div>
+  </section>
+
+  <!-- COMPARE -->
+  <section id="view-compare" class="view">
+    <div class="toolbar">
+      <select id="compareA"></select>
+      <span class="vs">vs</span>
+      <select id="compareB"></select>
+      <button id="compareBtn" class="btn primary">Compare</button>
+    </div>
+    <div id="compareResult"></div>
+  </section>
+
+  <!-- HEATMAP -->
+  <section id="view-heatmap" class="view">
+    <p class="hint">Failures recorded per tool and per agent, across every stored session. Darker means more failures.</p>
+    <h3>By tool</h3>
+    <div id="heatmapTools"></div>
+    <h3>By agent</h3>
+    <div id="heatmapAgents"></div>
+  </section>
+
+  <!-- LIVE -->
+  <section id="view-live" class="view">
+    <div class="toolbar">
+      <span id="liveStatus" class="live-status">Connecting…</span>
+      <button id="liveDemoBtn" class="btn primary">Run a live SIMULATED session</button>
+    </div>
+    <p class="hint">Events appear here in near real time as agents record them through the API.
+    The simulated session is generated locally and labeled SIMULATED.</p>
+    <div id="liveFeed" class="live-feed"></div>
+  </section>
+</main>
+
+<footer>
+  TraceDeck records observable events only. It never accesses hidden model reasoning.
+  Costs are estimates from the configured pricing table. Playback is read-only and never re-executes anything.
+</footer>
+
+<script src="/static/app.js"></script>
+</body>
+</html>

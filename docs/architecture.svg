@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="300" viewBox="0 0 900 300" font-family="monospace">
+  <rect width="900" height="300" fill="#14171c"/>
+  <text x="24" y="34" fill="#ffb000" font-size="16" font-weight="bold">TraceDeck Architecture</text>
+
+  <rect x="24" y="60" width="180" height="90" fill="#1a1e25" stroke="#ffb000"/>
+  <text x="40" y="88" fill="#e8e4da" font-size="13">Your agent</text>
+  <text x="40" y="110" fill="#9a958a" font-size="11">Python SDK</text>
+  <text x="40" y="128" fill="#9a958a" font-size="11">HTTP API</text>
+  <text x="40" y="146" fill="#9a958a" font-size="11">JSON / JSONL import</text>
+
+  <rect x="264" y="60" width="180" height="90" fill="#1a1e25" stroke="#ffb000"/>
+  <text x="280" y="88" fill="#e8e4da" font-size="13">Ingestion</text>
+  <text x="280" y="110" fill="#9a958a" font-size="11">Redaction first,</text>
+  <text x="280" y="128" fill="#9a958a" font-size="11">then cost estimate,</text>
+  <text x="280" y="146" fill="#9a958a" font-size="11">then storage</text>
+
+  <rect x="504" y="60" width="160" height="90" fill="#1a1e25" stroke="#ffb000"/>
+  <text x="520" y="88" fill="#e8e4da" font-size="13">SQLite</text>
+  <text x="520" y="110" fill="#9a958a" font-size="11">sessions</text>
+  <text x="520" y="128" fill="#9a958a" font-size="11">events</text>
+  <text x="520" y="146" fill="#9a958a" font-size="11">one file, local</text>
+
+  <rect x="264" y="190" width="180" height="90" fill="#1a1e25" stroke="#35d07f"/>
+  <text x="280" y="218" fill="#e8e4da" font-size="13">Analysis</text>
+  <text x="280" y="240" fill="#9a958a" font-size="11">Loop detector</text>
+  <text x="280" y="258" fill="#9a958a" font-size="11">Investigator</text>
+  <text x="280" y="276" fill="#9a958a" font-size="11">Efficiency score</text>
+
+  <rect x="504" y="190" width="160" height="90" fill="#1a1e25" stroke="#35d07f"/>
+  <text x="520" y="218" fill="#e8e4da" font-size="13">Mission control UI</text>
+  <text x="520" y="240" fill="#9a958a" font-size="11">Timeline + graph</text>
+  <text x="520" y="258" fill="#9a958a" font-size="11">Time Machine</text>
+  <text x="520" y="276" fill="#9a958a" font-size="11">Heatmap, compare, live</text>
+
+  <rect x="724" y="125" width="152" height="90" fill="#1a1e25" stroke="#4da3ff"/>
+  <text x="740" y="153" fill="#e8e4da" font-size="13">Optional LLM</text>
+  <text x="740" y="175" fill="#9a958a" font-size="11">Narrative only.</text>
+  <text x="740" y="193" fill="#9a958a" font-size="11">Never relabels</text>
+  <text x="740" y="211" fill="#9a958a" font-size="11">findings.</text>
+
+  <path d="M204 105 H264" stroke="#ffb000" stroke-width="2"/>
+  <path d="M444 105 H504" stroke="#ffb000" stroke-width="2"/>
+  <path d="M584 150 V190" stroke="#35d07f" stroke-width="2"/>
+  <path d="M444 235 H504" stroke="#35d07f" stroke-width="2"/>
+  <path d="M664 235 H760 V215" stroke="#4da3ff" stroke-width="2" stroke-dasharray="5 4"/>
+</svg>
