@@ -9,13 +9,14 @@ for when Aaron decides to ship it.
       **TraceDeck**. The original working name, "AgentLens," was rated
       AVOID for publication (multiple live projects already use it,
       including one with the same "flight recorder for AI agents"
-      framing; see NAME-CHECK-2026-12-08.md). TraceDeck was the fully
+      framing). TraceDeck was the fully
       clear top pick from that screen, and Aaron authorized the rename.
       Suggested repository name: `tracedeck`. A deeper trademark and
       domain check is still worth running before publication.
-- [ ] Replace the placeholder screenshot references in README.md with real
-      captures of the running app (dashboard, session detail with the
-      workflow graph, Time Machine, heatmap).
+- [ ] Capture real screenshots of the running app (dashboard, session
+      detail with the workflow graph, Time Machine, heatmap) and add
+      them to README.md, which currently describes the app in text
+      only; no screenshots are included yet.
 - [ ] Record a short demo GIF or video: load demo data, open the loop-bot
       session, show the Investigator findings and the Time Machine scrub.
 - [ ] Confirm the README quickstart works from a clean clone.

@@ -9,22 +9,25 @@ token, and second, in order, with the evidence to explain why.
 
 > **A note on the name.** This project was renamed to **TraceDeck** on
 > 2026-12-08. Its original working name, "AgentLens," was rated AVOID in
-> the pre-publication name check (NAME-CHECK-2026-12-08.md): multiple
-> live projects already use it in this niche, including one with the same
-> "flight recorder for AI agents" framing. TraceDeck was the fully clear
-> top pick from that screen.
+> a pre-publication name check: multiple live projects already use it in
+> this niche, including one with the same "flight recorder for AI agents"
+> framing. TraceDeck was the fully clear top pick from that screen.
 
 ![Architecture](docs/architecture.svg)
 
-## Screenshots
+## What you see when it runs
 
-_Screenshots are labeled placeholders until real captures are taken from the
-running app (see PUBLISHING.md)._
+Open http://127.0.0.1:5757 after starting the app and you get the mission
+control UI, preloaded with the simulated demo sessions described below:
 
-- `[ PLACEHOLDER: sessions dashboard with KPI strip ]`
-- `[ PLACEHOLDER: session detail: workflow graph, timeline, Investigator ]`
-- `[ PLACEHOLDER: Execution Time Machine mid-playback ]`
-- `[ PLACEHOLDER: failure heatmap ]`
+- A sessions dashboard with a KPI strip and searchable, filterable session
+  list.
+- A session detail view with the workflow graph, execution timeline,
+  expandable per-event inspection, and the Black Box Investigator findings.
+- The Execution Time Machine, for scrubbing through a recorded session
+  step by step with running totals.
+- A failure heatmap showing which tools and agents fail most across all
+  stored sessions.
 
 ## Why not just use Langfuse or LangSmith?
 
@@ -95,9 +98,19 @@ also stream a short simulated session in real time.
 ## Quickstart
 
 ```bash
-./run.sh
+bash run.sh
 # TraceDeck flight recorder on http://127.0.0.1:5757
 ```
+
+On Windows, use the PowerShell equivalent instead:
+
+```powershell
+.\run.ps1
+```
+
+Both scripts create a `.venv` on first run, install the requirements, and
+start the app. On Windows you can also run TraceDeck inside WSL and use
+`bash run.sh` there exactly as on Linux or macOS.
 
 Or manually:
 

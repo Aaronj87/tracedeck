@@ -37,9 +37,9 @@ that the shipped app actually delivers is claimed.
   hosted.
 - A crowded tail of small "flight recorder for agents" projects on PyPI and
   GitHub (flightrecorder-ai, ai-flight-recorder, agentblackbox, AgentRewind,
-  tapedeck-llm, and several projects literally named AgentLens; see
-  NAME-CHECK-2026-12-08.md). Most are recorders or replay tools only: they
-  capture a trace but do not investigate it.
+  tapedeck-llm, and several projects literally named AgentLens). Most are
+  recorders or replay tools only: they capture a trace but do not
+  investigate it.
 
 ## Where AgentLens differentiates (and actually ships it)
 
